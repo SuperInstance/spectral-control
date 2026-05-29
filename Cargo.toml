@@ -1,0 +1,8 @@
+[package]
+name = "spectral-control"
+version = "0.1.0"
+edition = "2021"
+description = "Spectral controllability analysis for graphs"
+license = "MIT"
+
+[dependencies]
